@@ -1,0 +1,18 @@
+uuid: 4920f9d7-794b-4be7-8989-761e0257089f
+langcode: en
+status: true
+dependencies:
+  config:
+    - filter.format.simple_formatting
+  module:
+    - ckeditor5
+format: simple_formatting
+editor: ckeditor5
+settings:
+  toolbar:
+    items:
+      - bold
+      - italic
+  plugins: {  }
+image_upload:
+  status: false

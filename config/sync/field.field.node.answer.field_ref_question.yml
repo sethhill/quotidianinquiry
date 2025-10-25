@@ -1,0 +1,29 @@
+uuid: f22bdcab-6115-4240-9db5-6eedb06b9a93
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ref_question
+    - group.type.question
+    - node.type.answer
+id: node.answer.field_ref_question
+field_name: field_ref_question
+entity_type: node
+bundle: answer
+label: Question
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:group'
+  handler_settings:
+    target_bundles:
+      question: question
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

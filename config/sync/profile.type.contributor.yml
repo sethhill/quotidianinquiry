@@ -1,0 +1,12 @@
+uuid: 035f5071-196b-46b5-acb2-4542813d3ac8
+langcode: en
+status: true
+dependencies: {  }
+id: contributor
+label: Contributor
+display_label: ''
+multiple: false
+registration: true
+roles: {  }
+allow_revisions: true
+new_revision: true

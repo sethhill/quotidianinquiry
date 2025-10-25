@@ -1,0 +1,28 @@
+uuid: d7b782f4-5726-49dd-a750-1f422c28950b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.answer.field_ref_question
+    - node.type.answer
+  module:
+    - user
+id: node.answer.default
+targetEntityType: node
+bundle: answer
+mode: default
+content:
+  field_ref_question:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 101
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden: {  }

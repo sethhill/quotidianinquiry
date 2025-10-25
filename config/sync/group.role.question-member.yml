@@ -1,0 +1,30 @@
+uuid: d87f4ea6-dd79-4b00-863e-a287a804155b
+langcode: en
+status: true
+dependencies:
+  config:
+    - group.type.question
+    - user.role.contributor
+id: question-member
+label: Member
+weight: -10
+admin: false
+scope: insider
+global_role: contributor
+group_type: question
+permissions:
+  - 'access content overview'
+  - 'administer members'
+  - 'delete group'
+  - 'delete group revisions'
+  - 'edit group'
+  - 'leave group'
+  - 'revert group revisions'
+  - 'update own group_membership relationship'
+  - 'view all group revisions'
+  - 'view any unpublished group'
+  - 'view group'
+  - 'view group revisions'
+  - 'view group_membership relationship'
+  - 'view latest group version'
+  - 'view own unpublished group'

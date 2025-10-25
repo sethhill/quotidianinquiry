@@ -1,0 +1,11 @@
+uuid: b1662e49-f384-4b40-bed0-51e4b4caaa22
+langcode: en
+status: true
+dependencies: {  }
+id: question
+label: Question
+description: ''
+new_revision: true
+creator_membership: true
+creator_wizard: false
+creator_roles: {  }

@@ -1,0 +1,11 @@
+uuid: 07fee266-51d5-4470-9248-01e0430b2811
+langcode: en
+status: true
+dependencies:
+  module:
+    - group
+id: group.token
+label: Token
+description: null
+targetEntityType: group
+cache: true

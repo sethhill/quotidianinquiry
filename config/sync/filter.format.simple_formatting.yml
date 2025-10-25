@@ -1,0 +1,17 @@
+uuid: b748eb3a-352e-40f6-9c74-51f8dce1c1cf
+langcode: en
+status: true
+dependencies: {  }
+name: 'Simple formatting'
+format: simple_formatting
+weight: 0
+filters:
+  filter_html:
+    id: filter_html
+    provider: filter
+    status: true
+    weight: -10
+    settings:
+      allowed_html: '<br> <p> <strong> <em>'
+      filter_html_help: true
+      filter_html_nofollow: false

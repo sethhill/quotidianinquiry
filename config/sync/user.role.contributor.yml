@@ -1,0 +1,13 @@
+uuid: 6ef2af46-7d13-43ff-9ceb-704bb398b30d
+langcode: en
+status: true
+dependencies:
+  module:
+    - group
+id: contributor
+label: Contributor
+weight: 2
+is_admin: false
+permissions:
+  - 'access group overview'
+  - 'create question group'

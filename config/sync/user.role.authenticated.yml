@@ -1,0 +1,22 @@
+uuid: b5dfc7f7-2471-4823-a4dd-4b690012f229
+langcode: en
+status: true
+dependencies:
+  config:
+    - filter.format.simple_formatting
+  module:
+    - filter
+    - group
+    - media
+    - system
+_core:
+  default_config_hash: dJ0L2DNSj5q6XVZAGsuVDpJTh5UeYkIPwKrUOOpr8YI
+id: authenticated
+label: 'Authenticated user'
+weight: 1
+is_admin: false
+permissions:
+  - 'access content'
+  - 'access group overview'
+  - 'use text format simple_formatting'
+  - 'view media'

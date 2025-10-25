@@ -1,0 +1,15 @@
+uuid: 25ca9e11-341b-4710-b790-195e8e8a0e72
+langcode: en
+status: true
+dependencies:
+  config:
+    - group.type.question
+    - user.role.administrator
+id: question-administrator
+label: Administrator
+weight: -9
+admin: true
+scope: outsider
+global_role: administrator
+group_type: question
+permissions: {  }

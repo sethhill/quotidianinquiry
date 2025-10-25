@@ -1,0 +1,22 @@
+uuid: caef51d4-cb77-40b4-a919-dfa44cc5b392
+langcode: en
+status: true
+dependencies:
+  module:
+    - group
+id: question
+label: Question
+type: 'canonical_entities:group'
+pattern: 'question/[group:title]'
+selection_criteria:
+  63be8194-779b-47ad-ae50-7a87f789cc4b:
+    id: 'entity_bundle:group'
+    negate: false
+    uuid: 63be8194-779b-47ad-ae50-7a87f789cc4b
+    context_mapping:
+      group: group
+    bundles:
+      question: question
+selection_logic: and
+weight: -5
+relationships: {  }
